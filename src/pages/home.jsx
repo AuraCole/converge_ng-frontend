@@ -1,7 +1,6 @@
 import React from "react";
-// import { Button } from "../components/ui/button";
-// import { Card, CardContent } from "../components/ui/card";
-import { Mail, ArrowRight } from "lucide-react";
+
+// import { Mail, ArrowRight } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -10,82 +9,41 @@ export default function LandingPage() {
       <header className="w-full flex justify-between items-center py-6 px-10 bg-white shadow-sm">
         <h1 className="text-xl font-semibold">CONVERGE NG</h1>
         <nav className="hidden md:flex gap-8 text-gray-700">
-          <a href="#about" className="hover:text-black">About</a>
-          <a href="#services" className="hover:text-black">Services</a>
-          <a href="#faq" className="hover:text-black">FAQ</a>
-          <a href="#career" className="hover:text-black">Career</a>
-          <a href="#contact" className="hover:text-black">Contact</a>
+          <a href="#about" className="hover:text-black">
+            About
+          </a>
+          <a href="#services" className="hover:text-black">
+            Services
+          </a>
+          <a href="#faq" className="hover:text-black">
+            FAQ
+          </a>
+          <a href="#career" className="hover:text-black">
+            Career
+          </a>
+          <a href="#contact" className="hover:text-black">
+            Contact
+          </a>
         </nav>
       </header>
 
       {/* Hero Section */}
-      <section className="text-center py-16 bg-gray-50">
-        <div className="max-w-3xl mx-auto px-6">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Peaceful Gatherings bring about Happy Moments
-          </h2>
-          <div className="flex justify-center gap-4 mb-8">
-            {/* <Button>Get Started</Button>
-            <Button variant="outline">Learn More</Button> */}
+      <section className=" flex text-center py-16 bg-gray-50">
+        <div className="">
+          <h1></h1>
+          <p></p>
+          <div className="flex">
+            <Button />
+            <Button />
           </div>
-          <img
-            src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=400&q=60"
-            alt="Happy people"
-            className="rounded-2xl shadow-lg mx-auto"
-          />
+        </div>
+        <div className="">
+          <img src="{image}" alt="" />
         </div>
       </section>
 
       {/* Services Section */}
-      <section id="services" className="py-20 bg-white text-center">
-        <div className="max-w-5xl mx-auto px-6">
-          <div className="grid md:grid-cols-3 gap-8">
-            {/* <Card>
-              <CardContent className="p-6">
-                <img
-                  src="https://cdn-icons-png.flaticon.com/512/2847/2847513.png"
-                  alt="Group Reservations"
-                  className="w-16 mx-auto mb-4"
-                />
-                <h3 className="text-xl font-semibold mb-2">
-                  Group Reservations
-                </h3>
-                <p className="text-gray-600">
-                  Effortlessly reserve tables and venues for social gatherings with friends.
-                </p>
-              </CardContent>
-            </Card> */}
-
-            {/* <Card>
-              <CardContent className="p-6">
-                <img
-                  src="https://cdn-icons-png.flaticon.com/512/847/847969.png"
-                  alt="Host Services"
-                  className="w-16 mx-auto mb-4"
-                />
-                <h3 className="text-xl font-semibold mb-2">Host Services</h3>
-                <p className="text-gray-600">
-                  Hire experienced hosts who manage your event flow from start to finish.
-                </p>
-              </CardContent>
-            </Card> */}
-
-            <Card>
-              <CardContent className="p-6">
-                <img
-                  src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png"
-                  alt="Group Catering"
-                  className="w-16 mx-auto mb-4"
-                />
-                <h3 className="text-xl font-semibold mb-2">Group Catering</h3>
-                <p className="text-gray-600">
-                  Enjoy delicious, customizable group catering options that fit every budget.
-                </p>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
+      <section id="services" className="py-20 bg-white text-center"></section>
 
       {/* About Section */}
       <section className="py-20 bg-gray-50 text-center">
@@ -94,8 +52,9 @@ export default function LandingPage() {
             Plan. Fund. Enjoy. The Future of Social Hangouts
           </h2>
           <p className="text-gray-600 mb-8">
-            Whether it’s a birthday celebration, reunion, or hangout, Converge NG simplifies
-            planning, funding, and coordination — all from your phone.
+            Whether it’s a birthday celebration, reunion, or hangout, Converge
+            NG simplifies planning, funding, and coordination — all from your
+            phone.
           </p>
           <img
             src="https://images.unsplash.com/photo-1512427691650-1b0010c69b95?auto=format&fit=crop&w=800&q=60"
@@ -150,8 +109,7 @@ export default function LandingPage() {
         </div>
       </section>
 
-     <Footer />
-      
+      <Footer />
     </div>
   );
 }

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+PRODID:-//Google Inc//Google Calendar 70.9054//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:REQUEST
+BEGIN:VTIMEZONE
+TZID:Africa/Lagos
+X-LIC-LOCATION:Africa/Lagos
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0100
+TZNAME:GMT+1
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=Africa/Lagos:20250823T113000
+DTEND;TZID=Africa/Lagos:20250823T120000
+DTSTAMP:20250822T161221Z
+ORGANIZER;CN=Rhoda Sam-olatunji:mailto:rhoda@gratitudeindia.com
+UID:78h76cm2naog26i6mc97uh8ocb@google.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=teecrown@gmail.com;X-NUM-GUESTS=0:mailto:teecrown@gmail.com
+X-GOOGLE-CONFERENCE:https://meet.google.com/wte-qucv-tha
+X-MICROSOFT-CDO-OWNERAPPTID:-1928387354
+CREATED:20250822T161216Z
+DESCRIPTION:-::~:~::~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~
+ :~:~:~:~:~:~:~:~::~:~::-\nJoin with Google Meet: https://meet.google.com/wt
+ e-qucv-tha\nOr dial: (ZA) +27 10 823 0538 PIN: 628540022#\nMore phone numbe
+ rs: https://tel.meet/wte-qucv-tha?pin=5944133599515&hs=7\n\nLearn more abou
+ t Meet at: https://support.google.com/a/users/answer/9282720\n\nPlease do n
+ ot edit this section.\n-::~:~::~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:
+ ~:~:~:~:~:~:~:~:~:~:~:~:~:~::~:~::-
+LAST-MODIFIED:20250822T161221Z
+LOCATION:
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Get to Know about the role and company - Freelance Recruit
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

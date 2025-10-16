@@ -1,6 +1,7 @@
-
+import React from 'react'
 import './App.css'
-import Home  from './pages/home'
+
+import Home  from './pages/login.jsx'
 
 function App() {
   
