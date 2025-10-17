@@ -1,62 +1,64 @@
 import React from "react";
-import Logo from "../assets/images/ConvergeLogo.png";
-import Button from "../components/utils/button";
+import Layout from "./Onboarding/Layout";
+import Button from "../components/utils/Button";
 import LoginImage from "../assets/images/LoginImage.png";
-const login = () => {
+import { Link } from "react-router";
+
+
+const Login = () => {
   return (
-    <div className="flex">
-      <div className="form">
-        <img src={Logo} alt="logo" />
-        <h1>Login</h1>
-        <p>Login to access your converge account </p>
-        <form action="">
-          <div className="input-field">
-            <label htmlFor="email">Email</label>
-            <input
-              type="email"
-              name="email"
-              id="email"
-              placeholder="Enter your email"
-            />
+    <Layout
+      title=" Login "
+      subtitle="Login to access your converge account"
+      image={LoginImage}
+      buttonElement={<Button text="Login" extrClass=" bg-[#515DEF] mt-6 text-black rounded-[4px] " />}
+      className="m-0 auto"
+    >
+      <form action="" className="w-[512px] my-4 ">
+        <div className="grid mb-4 ">
+          <label htmlFor="email">Email</label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Enter your email"
+            className=" h-[56px] bg-white   border rounded-[4px] px-4 py-2"
+          />
+        </div>
+        <div className="grid">
+          <label htmlFor="password">Password</label>
+          <input
+            type="password"
+            name="password"
+            id="password"
+            placeholder="Enter your password"
+            className="w-[512px] h-[56px] bg-white border rounded-[4px] px-4 py-2"
+          />
+        </div>
+        <div className="flex justify-between  text-center align-middle mt-4 w-[512px]">
+          <div className="flex  items-center  gap-2">
+            <input type="checkbox" name="remember" id="remember" />
+            <h3>Remember me</h3>
           </div>
-          <div className="input-field">
-            <label htmlFor="password">Password</label>
-            <input
-              type="password"
-              name="password"
-              id="password"
-              placeholder="Enter your email"
-            />
+          <div className="text-right ">
+            <Link to="/forgotpassword "  className="text-[#FF8682]">
+              Forgot Password?
+            </Link>
           </div>
-          <div className="flex items-center mb-4">
-            <div className="flex items-center gap-2">
-              <input type="checkbox" name="remember" id="remember" />
-              <h3>Remember me</h3>
-            </div>
-            <div className="text-right mb-4">
-              <a href="#forgot-password" className="text-[#FF8682]">
-                Forgot Password?
-              </a>
-            </div>
-          </div>
-          <div className="">
-            <Button text="login" />
-          </div>
-          <div className="">
-            <p>
-              Don't have an account?{" "}
-              <a href="#signup" className="text-[#FF8682]">
-                Sign up
-              </a>
-            </p>
-          </div>
-        </form>
-      </div>
-      <div className="image">
-        <img src={LoginImage} alt="" srcset="" />
-      </div>
-    </div>
+        </div>
+      
+        <div className=" flex justify-center mt-4 ">
+          <p>
+            Don't have an account?{" "}
+            <Link to="/signup"
+             className="text-[#FF8682]">
+              Sign up
+            </Link>
+          </p>
+        </div>
+      </form>
+    </Layout>
   );
 };
 
-export default login;
+export default Login;
