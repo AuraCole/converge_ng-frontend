@@ -1,6 +1,8 @@
 import React from 'react'
 import Layout from './Layout'
 import SignupImage from '../../assets/images/SignupImage.png'
+import Button from '../../components/utils/Button'
+import { GoogleLogin } from '@react-oauth/google'
 
 const signup = () => {
   return (
@@ -41,9 +43,9 @@ const signup = () => {
             </a>
           </div>
         </div>
-        {/* <div >
-          { Button }
-        </div> */}
+        
+        <Button text="Sign Up" extraClass=" justify-center my-10 sm:w-[350px] lg:w-[512px]  " />
+      
         <div className=" flex justify-center mt-4 ">
           <p>
             Don't have an account?{" "}
@@ -52,6 +54,7 @@ const signup = () => {
             </a>
           </p>
         </div>
+       
       </form>
     </Layout>
   )

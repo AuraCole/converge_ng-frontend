@@ -14,7 +14,7 @@ const Button = ({ text, onClick, extraClass = "" }) => {
   };
   return (
     <button
-      className={`w-[512px] h-12  px-2 py-2 bg-[#515DEF]  font-Poppins text-[#F3F3F3] rounded-[4px] htransition ${extraClass}`}
+      className={`w-[412px] mx-auto justify-center h-12  p-auto py-2 bg-[#FF8D28]  font-Poppins text-[#F3F3F3] rounded-[4px] htransition ${extraClass}`}
       onClick={handleClick}
       disabled={loading}
     >

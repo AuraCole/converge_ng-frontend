@@ -1,5 +1,5 @@
 import React from "react";
-
+import { Link } from "lucide-react";
 // import { Mail, ArrowRight } from "lucide-react";
 
 export default function LandingPage() {
@@ -9,9 +9,9 @@ export default function LandingPage() {
       <header className="w-full flex justify-between items-center py-6 px-10 bg-white shadow-sm">
         <h1 className="text-xl font-semibold">CONVERGE NG</h1>
         <nav className="hidden md:flex gap-8 text-gray-700">
-          <a href="#about" className="hover:text-black">
+          <Link to="#about" className="hover:text-black">
             About
-          </a>
+          </Link>
           <a href="#services" className="hover:text-black">
             Services
           </a>
