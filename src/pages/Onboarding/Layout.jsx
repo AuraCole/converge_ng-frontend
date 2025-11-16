@@ -1,9 +1,12 @@
-import React, { Children } from "react";
+import React from "react";
 import Logo from "../../assets/images/ConvergeLogo.svg";
 // import Button from "../../components/utils/Button";
 import { GoogleLogin } from "@react-oauth/google";
+import { useNavigate } from "react-router";
 
-const OnboardingLayout = ({ title, subtitle, image, children  }) => {
+const OnboardingLayout = ({ title, subtitle, image, children, showBackArrow }) => {
+  const navigate = useNavigate();
+  const backToLogin = () => {navigate('/login')};
   return (
     <div className="grid md:grid-cols-2 md:gap-[150px] min-h-screen    ">
       <div className="sm:ml-[12px] md:ml-[15px] ml-[20px] sm:mt-[30px] mt-[50px]   ">
@@ -12,7 +15,11 @@ const OnboardingLayout = ({ title, subtitle, image, children  }) => {
         <div className=" ml-[40px]  lg:ml-[70px] pt-[100px] text-[#313131]  ">
          <div className="ml-3"
          name='titles'>
-
+          <div>
+            {showBackArrow && <span className="cursor-pointer "> &lt;
+              onClick={navigate(backToLogin)}
+               </span>}
+          </div>
           <h1 className="   font-poppins font-600 font-semibold text-[40px]  ">
             {" "}
             {title}{" "}
